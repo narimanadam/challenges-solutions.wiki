@@ -1,1 +1,1 @@
-Welcome to the challenges-solutions wiki!
+[csbin callback Solutions](https://github.com/narimanadam/challenges-solutions/wiki/CSbin-Callbacks-Challenges)
